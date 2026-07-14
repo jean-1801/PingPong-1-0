@@ -1,0 +1,1 @@
+if (inicio = true and speed > 3) speed = 3

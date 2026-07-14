@@ -1,0 +1,43 @@
+Jogador 1
+Fazer ele mover pra cima ao apertar "W" - feito
+Fazer ele se mover para baixo ao apertar "S" - feito
+Fazelo ter sua velocidade parada quando soltar qualquer 1 desses botões - feito
+Impedir que ele saia por cima da room e por baixo - feito
+
+Jogador 2
+Fazer ele mover para cima para e para baixo ao apertar seta pra cima ou seta para baixo - feito
+fazer ele parar de andar a soltar as teclas - feito
+impedir que ele saia para fora - feito
+
+
+Bola
+Fazer ela se mover - feito
+Fazer ela quicar para um lugar aleatorio quando bater em algo - feito
+ter colisão com os objetos - feito
+Reiniciar a partida toda vez que bater no gol - feito
+Toda vez que bater em algo ter o soom de boing - feito
+Sua velocidade aumentar toda vez que bater em algo - feito
+Fazer que ela demore a andar no começo da partida - feito
+Fazr que ela começe por um direção aleatoria entre (45, 135, 225, 315) -ffeito
+
+
+Inteligencia artificial
+Criar variavel globlal que define se o jogo estara e 1 ou 2 jogadores - feito
+Se o jogo estiver e 1 jogador impedir que os comando do segundo jogar funcione - feito
+Fazer a ia seguir a bola - feito 
+Impedir que a raquete tenha uma velocidade muito alta - feito
+
+Sistema de pontos
+Criar variavel global que guardara o valor de ambos os pontos dos player - feito
+Fazer que toda vez que a bola bater no gol some 1 ponto para o lado respectitivo - feito
+toda vez que o jogo chegar a quantidade maxima de ponto ele é resetado - feito
+desenhar os pontos na tela - feito
+
+Sistema de sets
+Quando algum jogador chegar a 3 pontos ele fara 1 set
+Quando um set for completo os jogadores trocaram de lado
+QUando um set for completo os pontos reseta
+Serão 3 sets em disputa qm fazer 2 sets primeiro ganha
+Criar uma variavel global que gurdara a quantidade de sets de cada jogador
+Os sets so devem ser somado caso o jogador atinja 3 pontos
+
